@@ -175,4 +175,8 @@ if __name__ == "__main__":
     else:
         urls = [x.strip() for x in sys.argv[2:]]
 
+    # default to new data directory under project
+    if output_dir in ("../classin_data", "classin_data"):
+        output_dir = os.path.join(os.path.dirname(__file__), "..", "data", "classin")
+
     crawl_pages(urls, output_dir)
