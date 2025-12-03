@@ -37,8 +37,9 @@ wheels/
 *.swo
 *~
 
-# ChromaDB
+# ChromaDB / Local DB cache
 chroma/
+chromadb/
 *.sqlite3
 *.db
 
@@ -54,6 +55,7 @@ logs/
 # Results and cache
 results/
 .cache/
+cache/
 
 # Jupyter Notebook
 .ipynb_checkpoints
@@ -66,6 +68,14 @@ results/
 .dmypy.json
 dmypy.json
 
+# Data folders (do not commit large binaries)
+data/classin/images/
+data/*/images/
+
+# Old folders (post-migration; safe to ignore if re-created locally)
+classin_data/
+crawl_data/
+
 # Specific files to KEEP and push to GitHub
-!urls.txt
+!crawler/urls.txt
 !secrect.md
